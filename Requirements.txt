@@ -1,0 +1,48 @@
+Libraries Required :
+
+1. import os
+
+=> Why imported?
+	
+*To interact with the operating system (files and folders).
+
+=> Where used in your code?What it does?
+
+*Finds the Downloads folder.
+*Lists files in a directory.
+*Joins folder paths correctly.
+*Checks whether a file/folder exists.
+*Creates new folders.
+*Extracts file extensions.
+
+2. import shutil
+
+=> Why imported? 
+*To move, copy, or delete files.
+
+=> Where used?What it does?
+*Moves a file from Downloads to the appropriate category folder.
+Example: photo.jpg → Images/
+
+3. import logging
+
+=> Why imported? 
+*To keep a record (log) of what the program does.
+
+=> Where used?What it does?
+*Creates file_organizer.log.
+*Stores messages like:
+*Example log:
+*Created folder: Images
+*Moved photo.jpg
+*Error moving file xyz
+
+4. import time
+
+=> Why imported? 
+*To add a delay between checks.
+
+=> Where used?What it does?
+*Pauses the program for 60 seconds.
+*Then checks again for new files.
+*This prevents the program from continuously using CPU.

@@ -1,0 +1,10 @@
+                          GITHUB
+GitHub is a cloud-based platform that hosts Git repositories, allowing developers to safely store, manage, and collaborate on code. Its primary purpose is to provide version control (tracking every change made to a project over time) and to act as a social network for developers to share work and network globally.
+The Purpose of GitHubVersion Control:
+	Built on top of Git, it acts as a "time machine" for your code. It tracks exactly who changed what, when, and 	allows you to easily revert to previous, working versions if mistakes are made.
+Team Collaboration:
+	Instead of emailing files back and forth, teams can use features like branches (isolated workspaces to test 	new features) and pull requests (to review and merge code safely without overriding each other's work).
+Project Management: 
+	It includes built-in tools like Issues to track bugs, and Projects or Milestones to organize deadlines and 	product roadmaps.
+Hosting & Automation:
+	You can host both public and private projects. You can even use GitHub Pages to host static websites or 	GitHub Actions to automate software testing and deployment.

@@ -1,0 +1,20 @@
+                                     Data Science
+A B.Tech in Data Science (often a specialization under Computer Science Engineering) is an engineering degree focused on extracting actionable insights from large datasets. It combines core computer science with statistics, machine learning, and artificial intelligence. It is highly valued for driving data-backed decision-making across all major industries.
+Speciality & Core Curriculum:
+Unlike a traditional general CSE degree, the Data Science branch takes a specialized, application-driven approach.
+Core Skills: 
+	Students master programming languages like Python, R, and SQL, alongside database management and big data infrastructure.
+Math & Stats: 
+	Heavy emphasis on applied statistics, probability, and linear algebra to build mathematical foundations for intelligent systems.
+Specialized Subjects: 
+	Coursework includes Neural Networks, Machine Learning, Deep Learning, Natural Language Processing (NLP), and Data Visualization.
+Why is it Important?
+In the modern economy, data is the most critical asset for business strategy.
+Actionable Insights:
+ 	Data science empowers organizations to move from guesswork to predictive, evidence-based strategy.
+Industry Applications:
+ 	It drives critical advancements in virtually every sector, such as predicting disease trends in healthcare, fraud detection in finance, and personalized 	recommendations in e-commerce.
+Automation:
+ 	It allows for the development of smart automation tools, chatbots, and self-driving technologies.
+High Demand:
+ 	As companies increasingly rely on AI and big data, the demand for qualified Data Science engineers continues to grow significantly.
